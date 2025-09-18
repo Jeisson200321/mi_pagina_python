@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Hola Jeisson</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Hola, me llamo Jeisson</h1>
+    <button id="btn" onclick="saludar()">Haz clic</button>
+    <p id="mensaje" aria-live="polite"></p>
+  </div>
+
+  <script>
+    function saludar() {
+      const msg = document.getElementById('mensaje');
+      msg.textContent = '¡Mucho gusto! 😎';
+      // alterna un estilo de fondo cada vez que hagas clic
+      document.body.classList.toggle('alt-bg');
+    }
+  </script>
+</body>
+</html>
